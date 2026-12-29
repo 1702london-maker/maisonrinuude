@@ -1,0 +1,41 @@
+const u = (id: string, w = 1600) =>
+  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`
+
+export const IMG = {
+  living1: u('1618221195710-dd6b41faaea6'),
+  living2: u('1616486338812-3dadae4b4ace'),
+  living3: u('1600210492486-724fe5c67fb0'),
+  living4: u('1600607687939-ce8a6c25118c'),
+  living5: u('1600566753190-17f0baa2a6c3'),
+  living6: u('1600596542815-ffad4c1539a9'),
+  living7: u('1600607688969-a5bfcd646154'),
+  living8: u('1615874959474-d609969a20ed'),
+  living9: u('1586023492125-27b2c045efd7'),
+  living10: u('1600121848594-d8644e57abab'),
+  living11: u('1600047509807-ba8f99d2cdde'),
+  living12: u('1600573472550-8090b5e0745e'),
+  living13: u('1600607687644-c7171b42498f'),
+  exterior1: u('1600585154340-be6161a56a0c'),
+  exterior2: u('1560448204-e02f11c3d0e2'),
+  bedroom1: u('1505693416388-ac5ce068fe85'),
+  bedroom2: u('1540518614846-7eded433c457'),
+  bedroom3: u('1617806118233-18e1de247200'),
+  bedroom4: u('1616594039964-ae9021a400a0'),
+  kitchen1: u('1556909114-f6e7ad7d3136'),
+  kitchen2: u('1484154218962-a197022b5858'),
+  kitchen3: u('1565183997392-2f6f122e5912'),
+  detail1: u('1493663284031-b7e3aefcae8e'),
+  detail2: u('1513694203232-719a280e022f'),
+  detail3: u('1631679706909-1844bbd07221'),
+  detail4: u('1618219908412-a29a1bb7b86e'),
+  detail5: u('1598928506311-c55ded91a20c'),
+  detail6: u('1595526114035-0d45ed16cfbf'),
+  detail7: u('1602872030219-ad2b9a54315c'),
+  detail8: u('1618220179428-22790b461013'),
+  detail9: u('1615529182904-14819c35db37'),
+  studio1: u('1552321554-5fefe8c9ef14'),
+  portrait1: u('1522708323590-d24dbb6b0267'),
+  portrait2: u('1507652313519-d4e9174996dd'),
+} as const
+
+export type ImgKey = keyof typeof IMG
