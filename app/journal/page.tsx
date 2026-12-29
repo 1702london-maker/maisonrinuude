@@ -21,8 +21,8 @@ export default function JournalPage() {
         eyebrow="The Journal"
         title="Notes from the studio"
         lead="Considered writing on colour, materials, sourcing and the quiet craft of making a home."
-        image={IMG.living9}
-        alt="Bright reading corner with an armchair, books and layered neutral textiles"
+        image={IMG.living39}
+        alt="Living room designed by Maison Rinūude"
         ctas={[{ href: '/portfolio', label: 'View our work' }, { href: '/contact', label: 'Book a consultation', variant: 'ghost' }]}
       />
 
@@ -57,7 +57,7 @@ export default function JournalPage() {
 
       <section className="section">
         <div className="container split reverse">
-          <Photo src={IMG.detail2} alt="Designer's desk with fabric swatches, stone samples and a material board" ratio="r-4x3" />
+          <Photo src={IMG.lighting5} alt="Statement chandelier lighting" ratio="r-4x3" />
           <div>
             <span className="eyebrow">Plan with us</span>
             <h2>Read it, then see it in your home</h2>

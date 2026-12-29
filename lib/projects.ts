@@ -31,7 +31,7 @@ export const PROJECTS: Project[] = [
     ],
     scope: ['Full-home design', 'Custom millwork', 'Furniture and lighting', 'Art curation', 'Installation'],
     hero: IMG.living1,
-    gallery: g('living2', 'kitchen1', 'bedroom1', 'detail1'),
+    gallery: g('bedroom14', 'kitchen9', 'dining6', 'exterior4', 'bath6', 'stairs6', 'furniture6', 'lighting6', 'library5'),
   },
   {
     slug: 'inman-park-townhome',
@@ -47,7 +47,7 @@ export const PROJECTS: Project[] = [
     ],
     scope: ['Concept and space planning', 'Window treatments', 'Lighting design', 'Styling'],
     hero: IMG.living3,
-    gallery: g('living4', 'bedroom2', 'detail2', 'kitchen2'),
+    gallery: g('bedroom15', 'kitchen10', 'dining7', 'exterior5', 'bath7', 'stairs7', 'furniture7', 'lighting7', 'library6'),
   },
   {
     slug: 'alpharetta-estate',
@@ -63,7 +63,7 @@ export const PROJECTS: Project[] = [
     ],
     scope: ['Estate-wide design', 'Architectural detailing', 'Trade purchasing', 'Project management', 'Two-year care plan'],
     hero: IMG.exterior1,
-    gallery: g('living5', 'living6', 'bedroom3', 'detail3'),
+    gallery: g('bedroom16', 'kitchen11', 'dining8', 'exterior6', 'bath8', 'stairs8', 'furniture8', 'lighting8', 'library7'),
   },
   {
     slug: 'midtown-penthouse',
@@ -79,7 +79,7 @@ export const PROJECTS: Project[] = [
     ],
     scope: ['Full interior design', 'Art placement', 'Custom furniture', 'Lighting'],
     hero: IMG.living7,
-    gallery: g('living8', 'kitchen3', 'bedroom4', 'detail4'),
+    gallery: g('bedroom17', 'kitchen12', 'dining9', 'exterior7', 'bath9', 'stairs9', 'furniture9', 'lighting9', 'library8'),
   },
   {
     slug: 'sandy-springs-retreat',
@@ -95,7 +95,7 @@ export const PROJECTS: Project[] = [
     ],
     scope: ['Main living areas', 'Kitchen and dining', 'Outdoor living', 'Styling'],
     hero: IMG.living9,
-    gallery: g('living10', 'detail5', 'detail6', 'bedroom1'),
+    gallery: g('bedroom18', 'kitchen13', 'dining10', 'exterior8', 'bath10', 'stairs10', 'furniture10', 'lighting10', 'library9'),
   },
   {
     slug: 'roswell-modern',
@@ -111,7 +111,7 @@ export const PROJECTS: Project[] = [
     ],
     scope: ['Space planning', 'Built-ins', 'Furniture and lighting', 'Styling'],
     hero: IMG.living11,
-    gallery: g('living12', 'living13', 'detail7', 'detail8'),
+    gallery: g('bedroom19', 'kitchen14', 'dining11', 'exterior9', 'bath11', 'stairs11', 'furniture11', 'lighting11', 'bedroom20'),
   },
 ]
 

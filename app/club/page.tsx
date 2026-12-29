@@ -50,8 +50,8 @@ export default function ClubPage() {
         eyebrow="Membership"
         title="The Finishing Club"
         lead="A year-round design relationship for homes that deserve continued care. Seasonal styling, trade access and a studio on call."
-        image={IMG.living6}
-        alt="Softly styled living room with layered neutral textiles and a low linen sofa"
+        image={IMG.living37}
+        alt="Living room designed by Maison Rinūude"
         ctas={[{ href: '#join', label: 'Join the club' }, { href: '/pricing', label: 'See all pricing', variant: 'ghost' }]}
       />
 
@@ -67,7 +67,7 @@ export default function ClubPage() {
               <Link href="/services" className="link-arrow">Explore our services</Link>
             </div>
           </div>
-          <Photo src={IMG.detail5} alt="Styled console with ceramics and fresh stems in a quiet hallway" ratio="r-4x3" />
+          <Photo src={IMG.stairs5} alt="Entry hall and staircase" ratio="r-4x3" />
         </div>
       </section>
 
@@ -114,7 +114,7 @@ export default function ClubPage() {
 
       <section className="section section-alt">
         <div className="container split reverse">
-          <Photo src={IMG.bedroom3} alt="Calm primary bedroom with layered bedding and soft lamplight" ratio="r-4x3" />
+          <Photo src={IMG.bedroom13} alt="Bedroom designed by Maison Rinūude" ratio="r-4x3" />
           <div>
             <span className="eyebrow">Who it is for</span>
             <h2>For homes that are loved and lived in</h2>
@@ -214,7 +214,7 @@ export default function ClubPage() {
             <h2>Begin your membership</h2>
             <p>Tell us a little about your home. We will arrange a short home review and confirm the details of your year ahead.</p>
             <p className="muted">Annual membership at 750 dollars per month. Cancel after the first six months.</p>
-            <Photo src={IMG.living10} alt="Sunlit living room with a curated arrangement of books and objects" ratio="r-4x3" />
+            <Photo src={IMG.living38} alt="Living room designed by Maison Rinūude" ratio="r-4x3" />
           </div>
           <EnquiryForm title="Request an invitation" subtitle="We reply within one business day." defaultService="The Finishing Club" />
         </div>

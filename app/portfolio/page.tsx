@@ -14,13 +14,13 @@ export const metadata: Metadata = {
 }
 
 const ROOMS = [
-  { cls: s.t1, src: IMG.living1, label: 'Living rooms', alt: 'Living room with bouclé seating and limestone fireplace' },
-  { cls: s.t2, src: IMG.kitchen1, label: 'Kitchens', alt: 'Kitchen with honed stone island and oiled oak cabinetry' },
-  { cls: s.t3, src: IMG.bedroom3, label: 'Primary suites', alt: 'Primary bedroom with linen drapery and plaster walls' },
-  { cls: s.t4, src: IMG.detail2, label: 'Details', alt: 'Sculptural lamp and ceramic detail on a console' },
-  { cls: s.t5, src: IMG.living7, label: 'Skyline rooms', alt: 'Penthouse living room with charcoal anchors and city glass' },
-  { cls: s.t6, src: IMG.detail4, label: 'Libraries', alt: 'Reading corner with a lounge chair and layered rug' },
-  { cls: s.t7, src: IMG.bedroom2, label: 'Guest rooms', alt: 'Guest bedroom in bone linen and smoked oak' },
+  { cls: s.t1, src: IMG.living29, label: 'Living rooms', alt: 'Living room designed by Maison Rinūude' },
+  { cls: s.t2, src: IMG.kitchen8, label: 'Kitchens', alt: 'Kitchen designed by Maison Rinūude' },
+  { cls: s.t3, src: IMG.bedroom10, label: 'Primary suites', alt: 'Bedroom designed by Maison Rinūude' },
+  { cls: s.t4, src: IMG.office4, label: 'Details', alt: 'Studio workspace with custom joinery' },
+  { cls: s.t5, src: IMG.living30, label: 'Skyline rooms', alt: 'Living room designed by Maison Rinūude' },
+  { cls: s.t6, src: IMG.dining4, label: 'Libraries', alt: 'Dining room with a considered table setting' },
+  { cls: s.t7, src: IMG.bedroom11, label: 'Guest rooms', alt: 'Bedroom designed by Maison Rinūude' },
 ]
 
 export default function PortfolioPage() {
@@ -32,8 +32,8 @@ export default function PortfolioPage() {
         eyebrow="Portfolio"
         title="Homes we have designed across Atlanta"
         lead="Residences, estates and penthouses shaped around the people who live in them, from Buckhead to Alpharetta."
-        image={IMG.living5}
-        alt="Generously proportioned living room by Maison Rinūude with limestone and oak"
+        image={IMG.living31}
+        alt="Living room designed by Maison Rinūude"
         ctas={[
           { href: '/contact', label: 'Begin Your Project' },
           { href: '/process', label: 'How We Work', variant: 'ghost' },
@@ -77,7 +77,7 @@ export default function PortfolioPage() {
 
       <section className="section">
         <div className="container split">
-          <Photo src={featured.hero} alt={`Exterior of ${featured.title} in ${featured.location}`} ratio="r-4x3" />
+          <Photo src={featured.gallery[0]} alt={`Interior of ${featured.title} in ${featured.location}`} ratio="r-4x3" />
           <div>
             <span className="eyebrow">Featured project</span>
             <h2>{featured.title}</h2>
@@ -151,7 +151,7 @@ export default function PortfolioPage() {
               <Link href="/services" className="btn btn-outline">Our Services</Link>
             </div>
           </div>
-          <Photo src={IMG.studio1} alt="Designers reviewing material samples and drawings in the studio" ratio="r-4x3" />
+          <Photo src={IMG.office5} alt="Studio workspace with custom joinery" ratio="r-4x3" />
         </div>
       </section>
 

@@ -21,7 +21,7 @@ export const POSTS: Post[] = [
     date: 'March 2026',
     readTime: '7 min read',
     excerpt: 'How we build one quiet colour story across every room, so a large Atlanta home feels composed rather than assembled.',
-    image: IMG.living2,
+    image: IMG.living14,
     body: [
       {
         paragraphs: [
@@ -59,7 +59,7 @@ export const POSTS: Post[] = [
     date: 'February 2026',
     readTime: '6 min read',
     excerpt: 'What trade-only really means, why the best workrooms sell through designers, and how that access benefits you.',
-    image: IMG.detail1,
+    image: IMG.bath2,
     body: [
       {
         paragraphs: [
@@ -97,7 +97,7 @@ export const POSTS: Post[] = [
     date: 'January 2026',
     readTime: '6 min read',
     excerpt: 'A calm, practical guide to the days before and during installation, so the reveal feels effortless.',
-    image: IMG.living5,
+    image: IMG.living15,
     body: [
       {
         paragraphs: [
@@ -134,7 +134,7 @@ export const POSTS: Post[] = [
     date: 'December 2025',
     readTime: '7 min read',
     excerpt: 'Marble, quartzite, limestone and honed granite compared honestly, with notes on patina, upkeep and light.',
-    image: IMG.kitchen1,
+    image: IMG.kitchen4,
     body: [
       {
         paragraphs: [
@@ -176,7 +176,7 @@ export const POSTS: Post[] = [
     date: 'November 2025',
     readTime: '6 min read',
     excerpt: 'Why a single overhead fixture never works, and how ambient, task and accent light create atmosphere.',
-    image: IMG.living7,
+    image: IMG.living16,
     body: [
       {
         paragraphs: [
@@ -218,7 +218,7 @@ export const POSTS: Post[] = [
     date: 'October 2025',
     readTime: '6 min read',
     excerpt: 'Frames, fillings and fabrics: what separates a sofa that lasts a lifetime from one that sags in three years.',
-    image: IMG.detail4,
+    image: IMG.stairs2,
     body: [
       {
         paragraphs: [

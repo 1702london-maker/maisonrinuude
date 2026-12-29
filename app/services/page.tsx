@@ -16,43 +16,43 @@ const services = [
     t: 'Full-Service Interior Design',
     p: 'A complete design of your home, from architecture and layout to the last lamp. One team draws, sources, manages and installs, so the finished house feels like a single idea.',
     list: ['Space planning and architectural input', 'Material, colour and lighting schemes', 'Custom furniture and millwork design', 'Procurement and contractor coordination'],
-    img: IMG.living1, alt: 'Full-service living room design with limestone and oak', link: { href: '/pricing', label: 'View Pricing' },
+    img: IMG.living24, alt: 'Living room designed by Maison Rinūude', link: { href: '/pricing', label: 'View Pricing' },
   },
   {
     t: 'Single-Room Studio Design',
     p: 'For a living room, primary suite or kitchen that needs to be resolved properly. You receive the same drawings and trade access as a full home, scoped to one space.',
     list: ['Concept and furniture plan', 'Specified finishes and fabrics', 'Sourcing and ordering', 'Styled installation'],
-    img: IMG.bedroom1, alt: 'Primary bedroom designed as a single-room project', link: { href: '/contact', label: 'Enquire About a Room' },
+    img: IMG.bedroom9, alt: 'Bedroom designed by Maison Rinūude', link: { href: '/contact', label: 'Enquire About a Room' },
   },
   {
     t: 'Design Consultation',
     p: 'A focused session on site or by video. We assess the space, edit your pieces and leave you with a written direction you can execute with your own team.',
     list: ['Walkthrough of the home', 'Written recommendations and palette', 'Furniture layout guidance', 'Referrals to trusted trades'],
-    img: IMG.living4, alt: 'Designer consultation in a bright Atlanta living room', link: { href: '/contact', label: 'Book a Consultation' },
+    img: IMG.living25, alt: 'Living room designed by Maison Rinūude', link: { href: '/contact', label: 'Book a Consultation' },
   },
   {
     t: 'Bespoke Furniture and Sourcing',
     p: 'Sofas, tables and beds made to your measure in Southeastern workrooms, alongside antiques and trade-only pieces that you will not find in a showroom.',
     list: ['Custom upholstery in bouclé, linen and wool', 'Oiled oak and stone tables', 'Antique and vintage sourcing', 'Quality checks before delivery'],
-    img: IMG.detail5, alt: 'Bespoke furniture detail with fine upholstery', link: { href: '/pricing', label: 'See What Is Included' },
+    img: IMG.stairs3, alt: 'Entry hall and staircase', link: { href: '/pricing', label: 'See What Is Included' },
   },
   {
     t: 'Window Treatments and Lighting',
     p: 'Soft layers and considered light give a room its evening character. We design drapery, shades and fixtures together, so the whole scheme glows rather than glares.',
     list: ['Drapery, Roman shades and sheers', 'Lighting plans and layered scenes', 'Charcoal bronze and blackened steel fixtures', 'Measure, fabricate and hang'],
-    img: IMG.living7, alt: 'Room with floor-length drapery and layered lighting', link: { href: '/portfolio', label: 'See Finished Rooms' },
+    img: IMG.living26, alt: 'Living room designed by Maison Rinūude', link: { href: '/portfolio', label: 'See Finished Rooms' },
   },
   {
     t: 'Art Curation and Styling',
     p: 'Art makes a house personal. We source from galleries and artists, frame and hang with care, and style shelves, tables and beds until every surface feels intentional.',
     list: ['Gallery and artist introductions', 'Framing and conservation', 'Hanging plans and installation', 'Final styling with books and objects'],
-    img: IMG.detail2, alt: 'Styled shelf with art and ceramics', link: { href: '/journal', label: 'Read Styling Notes' },
+    img: IMG.lighting3, alt: 'Statement chandelier lighting', link: { href: '/journal', label: 'Read Styling Notes' },
   },
   {
     t: 'Installation and Project Management',
     p: 'Our project manager runs receiving, contractors and installation week. You step into a home that is complete, styled and ready to live in.',
     list: ['Warehouse receiving and inspection', 'Contractor scheduling and site visits', 'Installation week management', 'Walkthrough and punch list closeout'],
-    img: IMG.living10, alt: 'Finished and installed living room ready for the family', link: { href: '/process', label: 'See Our Process' },
+    img: IMG.living27, alt: 'Living room designed by Maison Rinūude', link: { href: '/process', label: 'See Our Process' },
   },
 ]
 
@@ -78,8 +78,8 @@ export default function ServicesPage() {
         eyebrow="Services"
         title="Design services for every stage of the home"
         lead="From a single room to a complete residence, each engagement is led by senior designers with full trade access and a managed installation."
-        image={IMG.living2}
-        alt="Elegant living room with sculptural seating and layered neutrals"
+        image={IMG.living28}
+        alt="Living room designed by Maison Rinūude"
         ctas={[
           { href: '/contact', label: 'Book a Consultation' },
           { href: '/pricing', label: 'View Pricing', variant: 'ghost' },
@@ -97,7 +97,7 @@ export default function ServicesPage() {
               <Link href="/portfolio" className="link-arrow">Browse Projects</Link>
             </div>
           </div>
-          <Photo src={IMG.detail1} alt="Close detail of textured fabrics and oak in a finished interior" ratio="r-4x3" />
+          <Photo src={IMG.furniture3} alt="Furniture and styling detail" ratio="r-4x3" />
         </div>
       </section>
 
@@ -158,13 +158,13 @@ export default function ServicesPage() {
               <Link href="/journal" className="btn btn-ghost-light">Material Notes</Link>
             </div>
           </div>
-          <Photo src={IMG.detail8} alt="Close view of natural stone, oak and textured plaster materials" ratio="r-4x3" />
+          <Photo src={IMG.library3} alt="Library with built-in shelving" ratio="r-4x3" />
         </div>
       </section>
 
       <section className="section section-alt">
         <div className="container split">
-          <Photo src={IMG.kitchen2} alt="Kitchen with stone surfaces and oak cabinetry on a managed install" ratio="r-4x3" />
+          <Photo src={IMG.kitchen7} alt="Kitchen designed by Maison Rinūude" ratio="r-4x3" />
           <div className="stack">
             <span className="eyebrow">Our Process</span>
             <h2>A clear path from first call to final styling</h2>
@@ -208,7 +208,7 @@ export default function ServicesPage() {
               <Link href="/portfolio/alpharetta-estate" className="btn btn-outline">See the Alpharetta Estate</Link>
             </div>
           </div>
-          <Photo src={IMG.exterior1} alt="Exterior of a finished Alpharetta estate" ratio="r-4x3" />
+          <Photo src={IMG.exterior2} alt="Home exterior in Atlanta" ratio="r-4x3" />
         </div>
       </section>
 

@@ -43,8 +43,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
   const quote = QUOTES[p.slug] ?? QUOTES['buckhead-residence']
   const materials = MATERIALS[p.type]
   const others = PROJECTS.filter(x => x.slug !== p.slug).slice(0, 3)
-  const extra = [IMG.detail9, IMG.detail3]
-  const imgs = [...p.gallery, ...extra].slice(0, 6)
+  const imgs = p.gallery.slice(3, 9)
 
   return (
     <>

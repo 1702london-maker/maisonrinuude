@@ -88,22 +88,22 @@ const articles = [
     slug: 'planning-a-whole-home-palette',
     title: 'How to plan a whole-home palette',
     text: 'Start with light, stone and wood, then add colour in layers rather than rooms.',
-    img: IMG.detail4,
-    alt: 'Soft neutral living room with layered textiles',
+    img: IMG.lighting2,
+    alt: 'Statement chandelier lighting',
   },
   {
     slug: 'trade-only-sourcing-explained',
     title: 'Trade-only sourcing explained',
     text: 'What the trade actually is, why it matters, and what it saves on a full home.',
-    img: IMG.detail1,
-    alt: 'Hand-finished furniture detail in a showroom',
+    img: IMG.furniture2,
+    alt: 'Furniture and styling detail',
   },
   {
     slug: 'preparing-your-home-for-installation-week',
     title: 'Preparing your home for installation week',
     text: 'A short checklist for access, storage and what to keep clear before delivery day.',
-    img: IMG.living9,
-    alt: 'Bright empty living space ready for furnishing',
+    img: IMG.living17,
+    alt: 'Living room designed by Maison Rinūude',
   },
 ]
 
@@ -142,8 +142,8 @@ export default function HomePage() {
         eyebrow="Residential interior design, Atlanta"
         title="Interiors for Atlanta's finest homes"
         lead="Calm, richly layered rooms in limestone, oiled oak and wool, designed, sourced and installed by a single studio."
-        image={IMG.living1}
-        alt="Serene living room with limestone fireplace and bouclé seating"
+        image={IMG.living18}
+        alt="Living room designed by Maison Rinūude"
         ctas={[
           { href: '/contact', label: 'Book a Consultation' },
           { href: '/portfolio', label: 'View Portfolio', variant: 'ghost' },
@@ -182,9 +182,9 @@ export default function HomePage() {
             </div>
           </div>
           <div className={styles.mosaic}>
-            <Photo src={IMG.living2} alt="Layered neutral sitting room with sculptural lighting" ratio="r-3x4" className={styles.mosaicTall} />
-            <Photo src={IMG.detail2} alt="Curated vignette of ceramics on an oak console" ratio="r-1x1" />
-            <Photo src={IMG.bedroom1} alt="Primary bedroom with linen bedding and soft daylight" ratio="r-1x1" />
+            <Photo src={IMG.living19} alt="Living room designed by Maison Rinūude" ratio="r-3x4" className={styles.mosaicTall} />
+            <Photo src={IMG.library2} alt="Library with built-in shelving" ratio="r-1x1" />
+            <Photo src={IMG.bedroom6} alt="Bedroom designed by Maison Rinūude" ratio="r-1x1" />
           </div>
         </div>
       </section>
@@ -257,7 +257,7 @@ export default function HomePage() {
               <Link href="/pricing" className="link-arrow">Understand pricing</Link>
             </div>
           </div>
-          <Photo src={IMG.kitchen1} alt="Kitchen with honed stone counters and charcoal cabinetry" ratio="r-4x3" />
+          <Photo src={IMG.kitchen5} alt="Kitchen designed by Maison Rinūude" ratio="r-4x3" />
         </div>
       </section>
 
@@ -283,9 +283,9 @@ export default function HomePage() {
 
       <section className="section section-white">
         <div className="container grid grid-3">
-          <Photo src={IMG.living6} alt="Dining room with oak table and linen drapery" ratio="r-3x4" />
-          <Photo src={IMG.bedroom3} alt="Restful bedroom in tonal greys" ratio="r-3x4" />
-          <Photo src={IMG.detail3} alt="Close view of plaster wall and brushed metal sconce" ratio="r-3x4" />
+          <Photo src={IMG.living20} alt="Living room designed by Maison Rinūude" ratio="r-3x4" />
+          <Photo src={IMG.bedroom7} alt="Bedroom designed by Maison Rinūude" ratio="r-3x4" />
+          <Photo src={IMG.office2} alt="Studio workspace with custom joinery" ratio="r-3x4" />
         </div>
       </section>
 
@@ -329,7 +329,7 @@ export default function HomePage() {
                 <Link href="/contact" className="btn btn-ghost-light">Ask About Membership</Link>
               </div>
             </div>
-            <Photo src={IMG.living7} alt="Evening living room lit by lamps and a low fire" ratio="r-4x3" />
+            <Photo src={IMG.living21} alt="Living room designed by Maison Rinūude" ratio="r-4x3" />
           </div>
         </div>
       </section>

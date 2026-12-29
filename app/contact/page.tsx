@@ -40,8 +40,8 @@ export default function ContactPage() {
         eyebrow="Contact"
         title="Let us talk about your home"
         lead="Tell us what you are imagining. We will take it from there."
-        image={IMG.living3}
-        alt="Elegant entry hall with a sculptural console and soft natural light"
+        image={IMG.living40}
+        alt="Living room designed by Maison Rinūude"
         ctas={[{ href: '#enquire', label: 'Send an enquiry' }, { href: '/portfolio', label: 'View our work', variant: 'ghost' }]}
       />
 
@@ -121,7 +121,7 @@ export default function ContactPage() {
             </div>
           </div>
           <div className={styles.mapBlock}>
-            <Photo src={IMG.exterior1} alt="Elegant Atlanta residence exterior at dusk with warm lit windows" ratio="r-4x3" />
+            <Photo src={IMG.exterior3} alt="Home exterior in Atlanta" ratio="r-4x3" />
             <div className={styles.mapCap}>
               <h3>Atlanta, Georgia</h3>
               <p>Studio visits by appointment.</p>

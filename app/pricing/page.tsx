@@ -55,8 +55,8 @@ export default function PricingPage() {
         eyebrow="Pricing"
         title="Clear fees for considered design"
         lead="Four packages and a handful of specialist services, each priced openly, so the investment is understood before the first sketch."
-        image={IMG.living5}
-        alt="Elegant living room with sculptural lighting and limestone surfaces in an Atlanta residence"
+        image={IMG.living36}
+        alt="Living room designed by Maison Rinūude"
         ctas={[
           { href: '/contact', label: 'Book a Consultation' },
           { href: '/process', label: 'See Our Process', variant: 'ghost' },
@@ -144,7 +144,7 @@ export default function PricingPage() {
 
       <section className="section">
         <div className="container split">
-          <Photo src={IMG.detail3} alt="Hand-finished linen drapery and oiled oak side table in soft daylight" ratio="r-4x3" />
+          <Photo src={IMG.bath5} alt="Spa-style bathroom" ratio="r-4x3" />
           <div>
             <span className="eyebrow">Finishing Club</span>
             <h2>Ongoing care for $750 per month</h2>

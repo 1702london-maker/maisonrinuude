@@ -27,8 +27,8 @@ const PHASES: Phase[] = [
   {
     id: 'discovery',
     name: 'Discovery',
-    image: IMG.living1,
-    alt: 'Light-filled living room with limestone fireplace and bouclé seating in an Atlanta home',
+    image: IMG.living32,
+    alt: 'Living room designed by Maison Rinūude',
     intro: 'Every commission begins at the house itself. We walk each room with you, study how the light moves from morning to evening, and listen for how your household actually lives rather than how it is meant to look.',
     we: 'We measure and photograph the home, review architectural drawings, and hold a long conversation about routines, collections, entertaining and the rooms you avoid.',
     you: 'An honest account of what is not working, images that appeal to you, and a sense of the investment you are prepared to make.',
@@ -38,8 +38,8 @@ const PHASES: Phase[] = [
   {
     id: 'proposal',
     name: 'Proposal',
-    image: IMG.detail1,
-    alt: 'Desk with fabric swatches, plans and a sample of oiled oak',
+    image: IMG.lighting4,
+    alt: 'Statement chandelier lighting',
     intro: 'Before any design fee is committed, you receive a clear proposal. It sets out scope, the package that suits it, a realistic schedule and a budget range for furnishings, so there are no surprises later.',
     we: 'We translate the brief into a fixed design fee, a furnishings budget range and a calendar that accounts for custom lead times.',
     you: 'Review the proposal, ask every question you have, and sign when the scope feels right.',
@@ -49,8 +49,8 @@ const PHASES: Phase[] = [
   {
     id: 'concept',
     name: 'Concept and Design Development',
-    image: IMG.detail4,
-    alt: 'Mood board of plaster, linen, travertine and walnut samples laid on a table',
+    image: IMG.furniture4,
+    alt: 'Furniture and styling detail',
     intro: 'Here the interior takes shape. We present a concept built on material, proportion and light, then refine it with you through floor plans, elevations, bespoke millwork drawings and full-scale samples.',
     we: 'Space planning, material palettes, lighting layouts, custom furniture drawings and a curated selection of every piece in each room.',
     you: 'Respond to the concept in person, handle the samples, and tell us what feels right and what does not. We revise until it does.',
@@ -60,8 +60,8 @@ const PHASES: Phase[] = [
   {
     id: 'sourcing',
     name: 'Sourcing and Procurement',
-    image: IMG.detail2,
-    alt: 'Hand-finished furniture and textiles in a trade showroom',
+    image: IMG.library4,
+    alt: 'Library with built-in shelving',
     intro: 'Most of what we specify is available only through the trade. We order directly from workrooms, ateliers and showrooms, inspect everything on arrival, and manage every delivery so nothing reaches your home until it is right.',
     we: 'Place orders, track lead times, receive and inspect goods at our Atlanta warehouse, and commission artisans for upholstery, stone and cabinetry.',
     you: 'Approve the final schedule and deposits. We handle the rest, and keep you informed of any change in timing.',
@@ -71,8 +71,8 @@ const PHASES: Phase[] = [
   {
     id: 'installation',
     name: 'Installation Week',
-    image: IMG.living4,
-    alt: 'Newly installed living room with layered rugs, lamps and styled shelving',
+    image: IMG.living33,
+    alt: 'Living room designed by Maison Rinūude',
     intro: 'A dedicated team arrives with everything at once. Furniture is placed, drapery hung, art mounted and shelves styled, usually within a single week. You walk back into a finished home.',
     we: 'Coordinate movers, installers, upholsterers and art handlers, place each piece, and finish every vignette with books, ceramics and flowers.',
     you: 'Stay away if you can. The reveal is better when everything is in place, and we are glad to host it with you.',
@@ -82,8 +82,8 @@ const PHASES: Phase[] = [
   {
     id: 'care',
     name: 'Care and Follow-up',
-    image: IMG.bedroom1,
-    alt: 'Calm primary bedroom with linen bedding and soft morning light',
+    image: IMG.bedroom12,
+    alt: 'Bedroom designed by Maison Rinūude',
     intro: 'A finished home continues to change. We return after the first month to adjust, resolve anything that needs attention, and remain available as your family, art and needs evolve.',
     we: 'A walkthrough thirty days after installation, care guidance for every material, and ongoing access through our Finishing Club.',
     you: 'Live in the rooms and tell us what you notice. The best refinements come from daily use.',
@@ -108,8 +108,8 @@ export default function ProcessPage() {
         eyebrow="Our Process"
         title="A considered path from first conversation to finished home"
         lead="Six phases, each with a clear purpose, a named deliverable and a person you can call. This is how a Maison Rinūude interior is made."
-        image={IMG.living2}
-        alt="Serene Atlanta living room with plaster walls, limestone and oiled oak"
+        image={IMG.living34}
+        alt="Living room designed by Maison Rinūude"
         ctas={[
           { href: '/contact', label: 'Book a Consultation' },
           { href: '/pricing', label: 'View Pricing', variant: 'ghost' },
@@ -191,7 +191,7 @@ export default function ProcessPage() {
               <Link href="/about" className="link-arrow">Meet the studio</Link>
             </div>
           </div>
-          <Photo src={IMG.studio1} alt="Designers reviewing plans and samples together in the Atlanta studio" ratio="r-5x4" />
+          <Photo src={IMG.furniture5} alt="Furniture and styling detail" ratio="r-5x4" />
         </div>
       </section>
 
@@ -212,7 +212,7 @@ export default function ProcessPage() {
               <Link href="/journal" className="link-arrow">Read design notes</Link>
             </div>
           </div>
-          <Photo src={IMG.detail5} alt="Client and designer reviewing a fabric sample beside a window" ratio="r-4x3" />
+          <Photo src={IMG.dining5} alt="Dining room with a considered table setting" ratio="r-4x3" />
         </div>
       </section>
 
@@ -235,7 +235,7 @@ export default function ProcessPage() {
 
       <section className="section section-dark">
         <div className="container split">
-          <Photo src={IMG.living6} alt="Finished Buckhead living room with custom sofa and limestone coffee table" ratio="r-4x3" />
+          <Photo src={IMG.living35} alt="Living room designed by Maison Rinūude" ratio="r-4x3" />
           <div>
             <span className="eyebrow">In Their Words</span>
             <p className="quote">They made a hundred decisions feel like one conversation. We walked back into a home that already felt like ours.</p>

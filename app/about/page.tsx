@@ -22,8 +22,8 @@ const values = [
 const team = [
   { n: 'Adaeze Okonkwo', r: 'Founder and Principal Designer', b: 'Leads concept, architecture and client direction on every residence. Previously designed hospitality interiors before opening the studio in Atlanta.', img: IMG.portrait1 },
   { n: 'Julian Mercer', r: 'Director of Design', b: 'Oversees drawings, millwork detailing and specification. Known for resolving difficult plans in older Inman Park and Decatur homes.', img: IMG.portrait2 },
-  { n: 'Camille Laurent', r: 'Head of Sourcing and Procurement', b: 'Manages trade accounts, antique dealers and custom workrooms, and keeps lead times honest from order through delivery.', img: IMG.studio1 },
-  { n: 'Marcus Bell', r: 'Project and Installation Manager', b: 'Coordinates contractors, receiving and the install week, so every piece arrives, fits and is styled as drawn.', img: IMG.detail9 },
+  { n: 'Camille Laurent', r: 'Head of Sourcing and Procurement', b: 'Manages trade accounts, antique dealers and custom workrooms, and keeps lead times honest from order through delivery.', img: IMG.portrait3 },
+  { n: 'Marcus Bell', r: 'Project and Installation Manager', b: 'Coordinates contractors, receiving and the install week, so every piece arrives, fits and is styled as drawn.', img: IMG.portrait4 },
 ]
 
 const trade = [
@@ -40,8 +40,8 @@ export default function AboutPage() {
         eyebrow="The Studio"
         title="A quiet studio for considered homes"
         lead="Maison Rinūude designs residences in Atlanta that feel calm, layered and entirely personal, from the first drawing to the final styled shelf."
-        image={IMG.living3}
-        alt="Calm living room with limestone fireplace and linen seating designed by Maison Rinūude"
+        image={IMG.living22}
+        alt="Living room designed by Maison Rinūude"
         ctas={[
           { href: '/contact', label: 'Book a Consultation' },
           { href: '/portfolio', label: 'View Our Work', variant: 'ghost' },
@@ -50,7 +50,7 @@ export default function AboutPage() {
 
       <section className="section section-white">
         <div className="container split">
-          <Photo src={IMG.portrait1} alt="Portrait of the founder and principal designer of Maison Rinūude" ratio="r-3x4" />
+          <Photo src={IMG.office3} alt="Studio workspace with custom joinery" ratio="r-3x4" />
           <div className="stack">
             <span className="eyebrow">Our Story</span>
             <h2>Designed slowly, lived in for decades</h2>
@@ -140,7 +140,7 @@ export default function AboutPage() {
                 </div>
               ))}
             </div>
-            <Photo src={IMG.detail5} alt="Craftsman detail of upholstery and joinery from a trade workroom" ratio="r-4x3" />
+            <Photo src={IMG.dining3} alt="Dining room with a considered table setting" ratio="r-4x3" />
           </div>
           <div className="row" style={{ marginTop: 40 }}>
             <Link href="/services" className="btn btn-outline">Bespoke Furniture and Sourcing</Link>
@@ -152,9 +152,9 @@ export default function AboutPage() {
       <section className="section section-white">
         <div className="container">
           <div className="grid grid-3">
-            <Photo src={IMG.kitchen1} alt="Kitchen with oiled oak cabinetry and stone worktops" ratio="r-4x3" />
-            <Photo src={IMG.bedroom3} alt="Restful bedroom with bouclé headboard and soft linen" ratio="r-4x3" />
-            <Photo src={IMG.detail3} alt="Detail of plaster wall and sculptural lighting" ratio="r-4x3" />
+            <Photo src={IMG.kitchen6} alt="Kitchen designed by Maison Rinūude" ratio="r-4x3" />
+            <Photo src={IMG.bedroom8} alt="Bedroom designed by Maison Rinūude" ratio="r-4x3" />
+            <Photo src={IMG.bath3} alt="Spa-style bathroom" ratio="r-4x3" />
           </div>
         </div>
       </section>
@@ -182,7 +182,7 @@ export default function AboutPage() {
 
       <section className="section section-white">
         <div className="container split">
-          <Photo src={IMG.living6} alt="Finished family living room in Atlanta with layered neutral textures" ratio="r-4x3" />
+          <Photo src={IMG.living23} alt="Living room designed by Maison Rinūude" ratio="r-4x3" />
           <div>
             <p className="quote">
               They listened longer than any designer we had met, and the house now feels like us on our best day. Installation week was seamless.
